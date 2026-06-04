@@ -30,33 +30,91 @@
         </div>
     </header>
 
-    <main class="container">
-      <section id="caso-estudio" class="section">
+    <!-- PROYECTOS DESTACADOS -->
+        <section id="caso-estudio" class="section">
             <h3>Proyectos Destacados</h3>
-            <article class="card">
+            
+            <!-- Proyecto 1: Instalaciones (El que ya armamos) -->
+          <article class="card">
                 <h4>Estandarización y Automatización de Comunicaciones (STS - Instalaciones)</h4>
                 <p><strong>Mi rol:</strong> Analista de Soporte (Canales Automáticos).</p>
-                <p><strong>Tecnologías aplicadas:</strong> HTML, CSS, JavaScript, y uso intensivo de IA Generativa (Gemini, ChatGPT) como copiloto de desarrollo.</p>
-                
-                <p><strong>El enfoque:</strong> No soy programadora de profesión, pero mi visión orientada a la gestión de procesos me permite identificar necesidades operativas y utilizar herramientas de Inteligencia Artificial para desarrollar soluciones tecnológicas funcionales desde cero.</p>
+                <p><strong>Tecnologías aplicadas:</strong> HTML, CSS, JavaScript, e IA Generativa como copiloto.</p>
+                <p><strong>El enfoque:</strong> Mi visión orientada a la gestión de procesos me permite identificar necesidades operativas y utilizar IAs para desarrollar soluciones tecnológicas funcionales desde cero.</p>
                 
                 <div class="extra-content" id="proyecto-instalaciones-detalles" style="display: none;">
-                    <p><strong>El desafío:</strong> En el día a día de la gestión y soporte del sector de Instalaciones (altas, bajas y recambios de ATMs), identifiqué que el equipo invertía una cantidad significativa de tiempo operativo en la creación manual de borradores y documentación repetitiva. Este proceso manual generaba cuellos de botella y aumentaba el riesgo de errores humanos (tipeo, formato, omisión de destinatarios) al cruzar información de múltiples bases de datos para armar los correos operativos.</p>
-                    
-                    <p><strong>La solución:</strong> Para optimizar este flujo, tomé la iniciativa de diseñar y desarrollar una WebApp interna. Apoyándome en IAs generativas para la estructuración del código, creé una interfaz limpia donde los analistas ingresan variables clave. La app centraliza la información, automatiza la carga de datos complejos y define destinatarios bajo reglas estrictas de negocio (PARA, CC, CCO). Se implementó estratégicamente como generador de "borradores" para mantener una fase de "Human Check", asegurando la validación humana en variables no automatizables (como llamados a sucursales).</p>
-                    
-                    <p><strong>El impacto:</strong></p>
-                    <ul>
-                        <li><strong>Ahorro de tiempo:</strong> Reducción drástica en los minutos de gestión por cada tarea que requería redactar un borrador.</li>
-                        <li><strong>Mitigación de errores:</strong> Al estandarizar la salida del texto, se eliminaron las inconsistencias y se mejoró la calidad de la información entregada.</li>
-                        <li><strong>Eficiencia operativa:</strong> El equipo pudo redirigir su tiempo y energía hacia la resolución técnica real de incidentes y el Quality Assurance, en lugar de desgastarse en tareas administrativas.</li>
-                    </ul>
+                    <p><strong>El desafío:</strong> En el día a día de la gestión y soporte del sector de Instalaciones (altas, bajas y recambios de equipamiento crítico como ATM, ATS y RAV), identifiqué que el equipo invertía mucho tiempo en la creación manual de borradores para la coordinación con equipos internos y proveedores. Esto generaba cuellos de botella y aumentaba el riesgo de errores al cruzar información de múltiples bases de datos.</p>
+                    <p><strong>La solución:</strong> Desarrollé una WebApp interna que centraliza la información, automatiza la carga de datos y define destinatarios bajo reglas de negocio estrictas (PARA, CC, CCO). Se implementó estratégicamente como generador de "borradores" para mantener un "Human Check" en variables no automatizables (ej. coordinación telefónica con sucursales).</p>
+                    <p><strong>El impacto:</strong> Reducción drástica en tiempos de gestión, eliminación de inconsistencias y estandarización del formato de comunicación de todo el sector.</p>
                 </div>
-                
                 <button class="read-more-btn" onclick="toggleContent('proyecto-instalaciones-detalles', this)">Ver más sobre este proyecto</button>
+            </article>
+
+            <!-- Proyecto 2: Reportes Google Chat (NUEVO) -->
+            <article class="card">
+                <h4>Automatización de Reportes de Disponibilidad (ATS / ATM)</h4>
+                <p><strong>Mi rol:</strong> Analista de Soporte (Canales Automáticos).</p>
+                <p><strong>Tecnologías aplicadas:</strong> HTML, CSS, JavaScript, Integración con Google Chat.</p>
+                <p><strong>El enfoque:</strong> Reemplazar un proceso de reporte manual y poco profesional por una solución automatizada, estética y escalable.</p>
+                
+                <div class="extra-content" id="proyecto-reportes-detalles" style="display: none;">
+                    <p><strong>El desafío:</strong> Diariamente se debía informar la disponibilidad a día vencido de los equipos ATS. El proceso era 100% manual y rudimentario: se tomaban capturas de pantalla de un Excel y se pegaban en un chat, lo que consumía tiempo y carecía de identidad visual.</p>
+                    <p><strong>La solución:</strong> Diseñé un script que procesa los datos y envía un reporte automático a Google Chat. Estructuré el mensaje con HTML y CSS para que la información se visualice de forma clara, moderna y estandarizada.</p>
+                    <p><strong>El impacto:</strong> Se eliminó por completo la carga manual del envío diario. El impacto visual fue tan positivo que el sector de ATM solicitó la implementación de la misma herramienta para su equipo, logrando una adopción inter-áreas exitosa.</p>
+                </div>
+                <button class="read-more-btn" onclick="toggleContent('proyecto-reportes-detalles', this)">Ver más sobre este proyecto</button>
+            </article>
+
+            <!-- Proyecto 3: Script de Excel (NUEVO) -->
+            <article class="card">
+                <h4>Script de Consolidación de Datos</h4>
+                <p><strong>Mi rol:</strong> Analista de Soporte Técnico.</p>
+                <p><strong>Tecnologías aplicadas:</strong> JavaScript / Scripting de hojas de cálculo.</p>
+                <p><strong>El enfoque:</strong> Optimizar la gestión de datos eliminando el trabajo operativo (copy-paste) para blindar la integridad de la información.</p>
+                
+                <div class="extra-content" id="proyecto-excel-detalles" style="display: none;">
+                    <p><strong>El desafío:</strong> Existía un flujo de trabajo que requería alimentar diariamente una planilla copiando y pegando información desde múltiples fuentes. Este trabajo era tedioso y altamente propenso a errores humanos (desfasaje de celdas, tipeo).</p>
+                    <p><strong>La solución:</strong> Desarrollé un script a medida que automatiza la extracción de datos desde las fuentes originales y los impacta directamente en la planilla consolidada, sin intervención manual.</p>
+                    <p><strong>El impacto:</strong> Tiempos de procesamiento reducidos a segundos y prevención total de errores de formato, garantizando datos fiables para la toma de decisiones.</p>
+                </div>
+                <button class="read-more-btn" onclick="toggleContent('proyecto-excel-detalles', this)">Ver más sobre este proyecto</button>
             </article>
         </section>
 
+        <!-- EXPERIENCIA LABORAL AMPLIADA -->
+        <section id="experiencia" class="section">
+            <h3>Experiencia Laboral</h3>
+            
+            <article class="job">
+                <h4>Analista de Soporte Técnico | BBVA</h4>
+                <span>Marzo 2025 - Actualidad</span>
+                <p>Gestión operativa y análisis de datos para asegurar la disponibilidad de la red de canales automáticos, liderando iniciativas de automatización.</p>
+                
+                <div class="extra-content" id="exp-bbva-detalles" style="display: none;">
+                    <ul>
+                        <li>Generación de reportes y KPIs basados en datos para respaldar la toma de decisiones estratégicas y la eficiencia operativa.</li>
+                        <li>Análisis de la disponibilidad de terminales de autoservicio (ATSS) e identificación de desvíos.</li>
+                        <li>Coordinación de cambios de denominación (carga de billetes) en cajeros automáticos (ATMs).</li>
+                        <li>Actualización y redacción de políticas y procedimientos internos del área.</li>
+                    </ul>
+                </div>
+                <button class="read-more-btn" onclick="toggleContent('exp-bbva-detalles', this)">Ver detalle de tareas</button>
+            </article>
+            
+            <article class="job">
+                <h4>Analista de Gestión de Incidentes | Mercado Libre</h4>
+                <span>Julio 2019 - Julio 2024</span>
+                <p>Gestión del ciclo de vida de bugs y aseguramiento de calidad (QA) para ecosistemas críticos de alto tráfico.</p>
+                
+                <div class="extra-content" id="exp-meli-detalles" style="display: none;">
+                    <ul>
+                        <li>Monitoreo constante, detección temprana y análisis de causa raíz (RCA) para incidentes críticos.</li>
+                        <li>Nexo interfuncional entre equipos de soporte y desarrollo (Product Owners) para agilizar la resolución de problemas antes del lanzamiento.</li>
+                        <li>Elaboración de documentación técnica detallada para el seguimiento de fallas recurrentes.</li>
+                    </ul>
+                </div>
+                <button class="read-more-btn" onclick="toggleContent('exp-meli-detalles', this)">Ver detalle de tareas</button>
+            </article>
+        </section>
         <!-- Experiencia resumida y al pie -->
         <section id="experiencia" class="section">
             <h3>Experiencia Laboral</h3>
