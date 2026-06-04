@@ -7,15 +7,13 @@
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <!-- Este es el botón que nos faltaba agregar -->
     <div class="container theme-toggle-wrapper">
         <button id="theme-toggle">🌙 Modo Oscuro</button>
     </div>
     
     <header class="hero">
         <div class="container hero-content">
-            <!-- Acá llamamos a tu foto. Asegurate de que el nombre coincida exacto -->
-            <img src="Perfil.png" alt="Foto de Guadalupe Yaworski" class="profile-pic">
+            <img src="perfil.png" alt="Foto de Guadalupe Yaworski" class="profile-pic">
             
             <div class="hero-text">
                 <h1>Guadalupe Yaworski</h1>
@@ -23,19 +21,18 @@
                 <p>Combino mi perfil analítico con una fuerte visión de negocio para monitorear KPIs, resolver incidentes complejos y actuar como nexo estratégico. Apasionada por la optimización constante de procesos y la calidad del usuario.</p>
                 <div class="contact-links">
                     <a href="mailto:guadalupe.yaworski@gmail.com">Email</a>
-                    <a href="https://www.linkedin.com/in/guadalupeyaworski/">LinkedIn</a>
-                    <a href="https://github.com/ggyaworski">GitHub</a>
+                    <a href="TU_LINK_DE_LINKEDIN" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+                    <a href="TU_LINK_DE_GITHUB" target="_blank" rel="noopener noreferrer">GitHub</a>
                 </div>
             </div>
         </div>
     </header>
 
-    <!-- PROYECTOS DESTACADOS -->
+    <main class="container">
         <section id="caso-estudio" class="section">
             <h3>Proyectos Destacados</h3>
             
-            <!-- Proyecto 1: Instalaciones (El que ya armamos) -->
-          <article class="card">
+            <article class="card">
                 <h4>Estandarización y Automatización de Comunicaciones (STS - Instalaciones)</h4>
                 <p><strong>Mi rol:</strong> Analista de Soporte (Canales Automáticos).</p>
                 <p><strong>Tecnologías aplicadas:</strong> HTML, CSS, JavaScript, e IA Generativa como copiloto.</p>
@@ -49,7 +46,6 @@
                 <button class="read-more-btn" onclick="toggleContent('proyecto-instalaciones-detalles', this)">Ver más sobre este proyecto</button>
             </article>
 
-            <!-- Proyecto 2: Reportes Google Chat (NUEVO) -->
             <article class="card">
                 <h4>Automatización de Reportes de Disponibilidad (ATS / ATM)</h4>
                 <p><strong>Mi rol:</strong> Analista de Soporte (Canales Automáticos).</p>
@@ -64,7 +60,6 @@
                 <button class="read-more-btn" onclick="toggleContent('proyecto-reportes-detalles', this)">Ver más sobre este proyecto</button>
             </article>
 
-            <!-- Proyecto 3: Script de Excel (NUEVO) -->
             <article class="card">
                 <h4>Script de Consolidación de Datos</h4>
                 <p><strong>Mi rol:</strong> Analista de Soporte Técnico.</p>
@@ -80,7 +75,6 @@
             </article>
         </section>
 
-        <!-- EXPERIENCIA LABORAL AMPLIADA -->
         <section id="experiencia" class="section">
             <h3>Experiencia Laboral</h3>
             
@@ -97,7 +91,7 @@
                         <li>Actualización y redacción de políticas y procedimientos internos del área.</li>
                     </ul>
                 </div>
-                <button class="read-more-btn" onclick="toggleContent('exp-bbva-detalles', this)">Ver detalle de tareas</button>
+                <button class="read-more-btn" onclick="toggleContent('exp-bbva-detalles', this)">Ver más sobre esta experiencia laboral</button>
             </article>
             
             <article class="job">
@@ -112,31 +106,53 @@
                         <li>Elaboración de documentación técnica detallada para el seguimiento de fallas recurrentes.</li>
                     </ul>
                 </div>
-                <button class="read-more-btn" onclick="toggleContent('exp-meli-detalles', this)">Ver detalle de tareas</button>
+                <button class="read-more-btn" onclick="toggleContent('exp-meli-detalles', this)">Ver más sobre esta experiencia laboral</button>
+            </article>
+
+            <article class="job">
+                <h4>Soporte funcional y Testing | Universal Assistance S.A.</h4>
+                <span>Agosto 2017 - Julio 2019</span>
+                <ul>
+                    <li>Ejecución de pruebas integrales en múltiples entornos para validar nuevas funcionalidades y correcciones antes de su implementación.</li>
+                    <li>Soporte funcional especializado para la aplicación crítica de CRM (Siebel).</li>
+                </ul>
             </article>
         </section>
-     
-        <!-- Herramientas y estudios -->
+
         <section id="skills-educacion" class="section two-columns">
             <div class="skills">
                 <h3>Herramientas Técnicas</h3>
                 <ul class="tag-list">
                     <li>Jira & Postman</li>
                     <li>SQL, Tableau & Looker</li>
-                    <li>Prompt Engineering</li>
+                    <li>Prompt Engineering & IA Generativa</li>
                     <li>Google Apps Script & Python</li>
                     <li>Bug Tracking & RCA</li>
+                    <li>HTML, CSS & JavaScript</li>
                 </ul>
             </div>
+            
             <div class="education">
-                <h3>Educación</h3>
+                <h3>Educación Formal</h3>
                 <ul>
-                    <li><strong>Lic. en Administración de Empresas</strong> - UTN (Graduación: 2026)</li>
-                    <li><strong>Professional Testing Master</strong> - UTN (2024)</li>
+                    <li><strong>Lic. en Administración de Empresas (Ciclo de complementación)</strong> - UTN (En curso)</li>
+                </ul>
+
+                <h3 style="margin-top: 25px;">Certificaciones y Seminarios</h3>
+                <ul style="list-style-type: none; padding-left: 0;">
+                    <li style="margin-bottom: 10px;">🎓 <a href="https://www.linkedin.com/in/guadalupeyaworski/overlay/Certifications/1009212468/treasury?profileId=ACoAAAr7sVQBFc035kiEfxOafX_t2Co93gdIsKk" target="_blank" rel="noopener noreferrer" style="color: var(--link-color); text-decoration: none; font-weight: 500;">Professional Testing Master (UTN)</a></li>
+                    <li style="margin-bottom: 10px;">🎓 <a href="https://openbadgefactory.com/v1/assertion/d918ef3fb0933435345b2475e98c2f652b169b24.html" target="_blank" rel="noopener noreferrer" style="color: var(--link-color); text-decoration: none; font-weight: 500;">Seminario Inteligencia Artificial (UTN)</a></li>
+                    <li style="margin-bottom: 10px;">🎓 <a href="https://openbadgefactory.com/v1/assertion/483048423872fc0c58d25c139625c65795632f27.html" target="_blank" rel="noopener noreferrer" style="color: var(--link-color); text-decoration: none; font-weight: 500;">Seminario Introducción a GPT (UTN)</a></li>
+                    <li style="margin-bottom: 10px;">🎓 <a href="https://www.linkedin.com/learning/certificates/c9c73b1c4ef552dc540813a8876ab3022bd9730dd225ce6e548b667e94449e76?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base_certifications_details%3B4xnGbk21TxyHdLutdlwnEw%3D%3D" target="_blank" rel="noopener noreferrer" style="color: var(--link-color); text-decoration: none; font-weight: 500;">Fundamentos de la programación: Pruebas de software y QA</a></li>
+                    <li style="margin-bottom: 10px;">🎓 <a href="https://www.linkedin.com/learning/certificates/3412f52406447b536b07b046cb6c7f3a41a2df6f3a7272f687458c5b16b57d16?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base_certifications_details%3B4xnGbk21TxyHdLutdlwnEw%3D%3D" target="_blank" rel="noopener noreferrer" style="color: var(--link-color); text-decoration: none; font-weight: 500;">Fundamentos de IA</a></li>
+                    <li style="margin-bottom: 10px;">🎓 <a href="https://www.linkedin.com/learning/certificates/756d978528046b141b4b68913a2c3a1677f2587e62fd799587187fa7cf2bfa45?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base_certifications_details%3B4xnGbk21TxyHdLutdlwnEw%3D%3D" target="_blank" rel="noopener noreferrer" style="color: var(--link-color); text-decoration: none; font-weight: 500;">Claude (LinkedIn Learning)</a></li>
+                    <li style="margin-bottom: 10px;">🎓 <a href="https://www.linkedin.com/learning/certificates/3a1f7469e21d1aacd729e2fd037fdcc4f249b76a84e395d9d06989464589b7fd?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base_certifications_details%3B4xnGbk21TxyHdLutdlwnEw%3D%3D" target="_blank" rel="noopener noreferrer" style="color: var(--link-color); text-decoration: none; font-weight: 500;">Tableau Esencial</a></li>
+                    <li style="margin-bottom: 10px;">🎓 <a href="https://www.linkedin.com/learning/certificates/972e0bafb64fb98c9847edbe870cd666ec8639c875a9ebeda20ed1948b0fb807?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base_certifications_details%3B4xnGbk21TxyHdLutdlwnEw%3D%3D" target="_blank" rel="noopener noreferrer" style="color: var(--link-color); text-decoration: none; font-weight: 500;">SLA para IT</a></li>
                 </ul>
             </div>
         </section>
     </main>
+
     <script src="app.js"></script>
 </body>
 </html>
