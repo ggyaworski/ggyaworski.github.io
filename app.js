@@ -25,3 +25,14 @@ themeToggleBtn.addEventListener('click', () => {
         themeToggleBtn.innerText = '☀️ Modo Claro';
     }
 });
+function toggleContent(contentId, buttonElement) {
+    const content = document.getElementById(contentId);
+    
+    if (content.style.display === "none") {
+        content.style.display = "block";
+        buttonElement.innerText = "Ver menos";
+    } else {
+        content.style.display = "none";
+        buttonElement.innerText = "Ver más sobre este proyecto";
+    }
+}
